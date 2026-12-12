@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Élan — Estúdio de Maquiagem",
+  "description": "Estúdio de maquiagem de alto padrão especializado em noivas, produções sociais de gala e beleza editorial com atendimento privativo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
